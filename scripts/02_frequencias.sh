@@ -1,7 +1,5 @@
 #!/bin/bash
-# 02_frequencias.sh - Conta a frequencia de cada palavra do TREINO.
-# Saida: resultados/freq_treino.txt (formato: frequencia palavra)
-# Uso: ./scripts/02_frequencias.sh
+
 
 export LC_ALL=C.UTF-8
 TREINO="dados/treino.txt"
