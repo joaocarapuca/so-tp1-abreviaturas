@@ -1,8 +1,4 @@
 #!/bin/bash
-# 01_dividir.sh - Divide o corpus em 80% treino e 20% teste.
-# Estrategia: a linha N vai para teste se N e multiplo de 5 (NR%5==0).
-# Uso (a partir da raiz do repositorio): ./scripts/01_dividir.sh
-
 ENTRADA="dados/frasesPublico10000.txt"
 TREINO="dados/treino.txt"
 TESTE="dados/teste.txt"
