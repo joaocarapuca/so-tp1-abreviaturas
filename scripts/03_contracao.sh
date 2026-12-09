@@ -1,8 +1,4 @@
 #!/bin/bash
-# 03_contracao.sh - Abordagem 1: CONTRACAO (remocao de vogais).
-# Uso: ./scripts/03_contracao.sh [MIN_FREQ] [MIN_LEN]
-# Saida: resultados/abreviaturas_contracao.txt (abreviatura<TAB>palavra)
-
 export LC_ALL=C.UTF-8
 MIN_FREQ=3
 MIN_LEN=4
